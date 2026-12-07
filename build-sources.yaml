@@ -81,4 +81,4 @@
 - name: Ticket vending machine
   branch_name: bn/ticket-vending-machine-03
   dir_name: ticket-vending-machine
-  commit_id: b2f694e519a8a5d9b5ef5456cbbd2cb46a81c2b1
+  commit_id: 8903dce37d5ec88c2ca5154d263f4f6fead1cb6a
