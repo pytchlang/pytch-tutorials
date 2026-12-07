@@ -48,19 +48,19 @@ which happen in this order:
 We will now think a bit more about what has to happen in each of these
 steps, and then start work.
 
-#### Choosing the ticket
+### Choosing the ticket
 
 We will show the three tickets, and let the customer click on the one
 they want.  We'll need to remember which ticket they chose.
 
-#### Paying for the ticket
+### Paying for the ticket
 
 Once we know what ticket the customer wants, we will show the two
 coins and one note, and let the customer click on them until they have
 added enough money.  We'll need to keep track of how much money has
 been received by the machine.
 
-#### Showing the change
+### Showing the change
 
 Once the customer has put enough (or maybe too much) money in, we'll
 need to work out how much change the customer needs (if any), and show
